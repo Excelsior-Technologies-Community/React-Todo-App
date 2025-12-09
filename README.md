@@ -57,7 +57,7 @@ This app supports full CRUD operations and provides a clean UI with real-time up
 
 
 # 📂 Project Folder Structure
-
+```pgsql
 mern-todo/
 │
 ├── backend/
@@ -82,6 +82,7 @@ mern-todo/
     │   └── main.jsx
     ├── package.json
     └── vite.config.js
+```
 
 ----------------------------------------------------------------------------------
 
@@ -130,5 +131,6 @@ npm install
 ```dash
 npm run dev
 ```
+
 
 Frontend runs at: http://localhost:5173
